@@ -1,0 +1,12 @@
+# 의존성·빌드 산출물
+node_modules/
+dist/
+*.tsbuildinfo
+.vite/
+coverage/
+
+# 로컬 환경
+.DS_Store
+*.log
+.env
+.env.*

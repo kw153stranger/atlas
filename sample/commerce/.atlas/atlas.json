@@ -1,0 +1,10 @@
+{
+  "format": "atlas/0.1",
+  "name": "커머스 플랫폼",
+  "description": "주문·결제·포인트 Spring 백엔드 예제",
+  "repository": "commerce-backend",
+  "stack": ["Java 21", "Spring Boot 3", "Kafka", "MySQL"],
+  "canvas": "canvas/main.canvas",
+  "agent": { "protocol": "acp", "name": "Claude Code", "autonomy": "approve" },
+  "lenses": ["feature", "task", "ai", "drift"]
+}
